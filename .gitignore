@@ -1,0 +1,109 @@
+# DNS Server Project - .gitignore
+# SIT202 - Computer Networks and Communication
+# Student: Michael Pappas
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Logs and debugging
+*.log
+logs/
+debug.log
+dns_server.log
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# Documentation builds
+docs/_build/
+.readthedocs.yml
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Configuration files (if you add any sensitive configs)
+config.ini
+.env
+secrets.txt
+
+# Screenshots and media (optional - remove if you want to include screenshots)
+screenshots/
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# PDF reports (optional - remove if you want to include your report)
+*.pdf
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Network capture files
+*.pcap
+*.cap
+
+# Any personal notes
+notes.txt
+todo.txt
+personal_notes/
